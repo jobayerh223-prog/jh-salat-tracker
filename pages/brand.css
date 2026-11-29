@@ -1,0 +1,46 @@
+/* JH Salat Tracker brand layer for the Sura, Dua and Quranic Words pages.
+   Colours and fonts only: the content, layout and behaviour of each page are exactly as supplied. */
+@font-face { font-family: 'Inter'; font-weight: 100 900; src: url('fonts/inter.ttf') format('truetype'); font-display: swap; }
+@font-face { font-family: 'Noto Sans Bengali'; font-weight: 100 900; src: url('fonts/notosansbengali.ttf') format('truetype'); font-display: swap; }
+/* offline fallback for the Quran script (the pages' own UthmanicHafs is used first whenever it can load) */
+@font-face { font-family: 'Amiri Quran'; font-weight: 400; src: url('fonts/amiri-quran.ttf') format('truetype'); font-display: swap; }
+
+:root {
+  --bg: #F2F6F4; --fg: #16241F; --mut: #5B6D66; --ln: #E4EAE7; --hl: #1B4B43; --card: #FFFFFF;
+  --ok: #3F8B5C; --mark: #E9D9AE; --markfg: #5A4310; --gold: #C9A24B; --low: #C1543F;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #F2F6F4; --fg: #16241F; --mut: #5B6D66; --ln: #E4EAE7; --hl: #1B4B43; --card: #FFFFFF;
+    --ok: #3F8B5C; --mark: #E9D9AE; --markfg: #5A4310; --gold: #C9A24B; --low: #C1543F;
+  }
+}
+html { background: var(--bg); }
+body { font-family: 'Inter', 'Noto Sans Bengali', 'Kalpurush', 'Siyam Rupali', system-ui, sans-serif; }
+
+/* header + controls: white surface, teal title, soft brand-green shadow, same 12/14dp rounding as the app */
+header { background: var(--card); border-bottom-color: var(--ln); box-shadow: 0 4px 14px rgba(18, 56, 50, .07); }
+#info { color: var(--hl); font-weight: 700; }
+#info small { color: var(--mut); }
+select, button, input, input[type=search] { font-family: inherit; border-radius: 12px; background: var(--bg); }
+.grp { border-radius: 14px; background: var(--bg); }
+label.t { border-radius: 12px; background: var(--bg); }
+.sl select { background: transparent; }
+.ib:hover, .tg:hover .ico, .dlb:hover { background: rgba(27, 75, 67, .10); }
+
+/* verses, words, timeline: teal for structure, gold for "you are here" */
+.v.on { background: var(--card); box-shadow: inset 3px 0 0 var(--gold); }
+.w.h, .w.pw { background: rgba(201, 162, 75, .24); }
+.w.seen b { color: color-mix(in srgb, var(--hl) 75%, var(--fg)); }
+.w.tw { box-shadow: inset 0 -3px 0 var(--gold); }
+.ti.on { background: rgba(27, 75, 67, .10); }
+.card { border-radius: 16px; box-shadow: 0 1px 6px rgba(27, 75, 67, .06); }
+.card.ap { border-color: var(--gold); box-shadow: 0 0 0 2px var(--gold); }
+.banner { border-radius: 14px; }
+#chk.ok { color: var(--ok); }
+#chk.bad { color: var(--low); }
+
+/* fonts: brand Latin + Bangla for every label; Quran script keeps its own font with a Quran-style fallback */
+.w em { font-family: 'Inter', 'Noto Sans Bengali', system-ui, sans-serif; }
+.ar, .card .wa, .big .wa { font-family: 'UthmanicHafs', 'Amiri Quran', 'Traditional Arabic', serif; }

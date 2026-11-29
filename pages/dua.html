@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>কুরআন থেকে ১০১ দোয়া</title>
+<style>
+@font-face{font-family:'UthmanicHafs';src:url('https://verses.quran.foundation/fonts/quran/hafs/uthmanic_hafs/UthmanicHafs1Ver18.woff2') format('woff2');font-display:swap}
+:root{--bg:#fff;--fg:#1b1b1b;--mut:#8a8a8a;--ln:#e6e6e6;--hl:#1f8fd6;--card:#fafafa}
+@media(prefers-color-scheme:dark){:root{--bg:#121417;--fg:#eee;--mut:#8b929a;--ln:#2a2f35;--hl:#4db3ff;--card:#181b1f}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:"Noto Sans Bengali","Kalpurush",system-ui,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--ln);padding:10px 14px;display:flex;flex-direction:column;gap:8px}
+#info{font-size:15px;font-weight:600}#info small{color:var(--mut);font-weight:400;margin-left:6px}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+select,button,input{font:inherit;padding:7px 10px;border:1px solid var(--ln);border-radius:10px;background:var(--card);color:var(--fg)}
+select{max-width:100%;flex:1 1 220px}input{flex:1 1 140px;min-width:0}button,label.t{cursor:pointer}
+.play{width:44px;height:44px;border-radius:50%;border:0;padding:0;background:var(--hl);color:#fff;font-size:18px}
+label.t{display:inline-flex;align-items:center;gap:4px;font-size:13px;padding:6px 10px;border:1px solid var(--ln);border-radius:10px;background:var(--card)}
+label.t:has(input:checked){background:var(--hl);color:#fff;border-color:var(--hl)}label.t input{display:none}
+main{max-width:820px;margin:0 auto;padding:8px 16px 80px}
+.v{padding:22px 0;border-bottom:1px solid var(--ln)}.v.on{background:var(--card)}
+.k{color:var(--mut);font-size:14px;display:flex;gap:14px;align-items:center;margin-bottom:10px}.k button{padding:2px 10px;font-size:12px}
+.ar{direction:rtl;font-family:"UthmanicHafs","Traditional Arabic",serif;font-size:2.1rem;line-height:2.4;display:flex;flex-wrap:wrap;gap:6px 12px}
+.w{display:flex;flex-direction:column;align-items:center;padding:2px 8px 4px;border-radius:10px;cursor:pointer}.w b{font-weight:400}
+.w i{font-style:normal;font-family:"Noto Sans Bengali",system-ui,sans-serif;direction:ltr;font-size:.85rem;line-height:1.3;color:var(--mut);opacity:0;max-width:120px;text-align:center}
+.w.seen i,.w.ms i{opacity:1}.w.seen b{color:color-mix(in srgb,var(--hl) 60%,var(--fg))}
+.w.h,.w.pw{background:rgba(31,143,214,.14)}.w.h b,.w.h i,.w.pw b,.w.pw i{color:var(--hl)}
+body.nm .w i{display:none}body.nt .w em{display:none}
+.w em{font-style:normal;font-family:system-ui,sans-serif;direction:ltr;font-size:.8rem;line-height:1.25;color:var(--mut);margin-top:2px;max-width:130px;text-align:center}
+.w.h em,.w.pw em{color:var(--hl)}.v{scroll-margin-top:calc(var(--hh,120px) + 6px)}.end{align-self:center;color:var(--mut)}
+.bn{margin-top:8px;font-size:1.1rem;line-height:1.8;opacity:0;max-height:0;overflow:hidden;transition:opacity .5s,max-height .5s}
+.v.show .bn{opacity:1;max-height:600px}#msg{padding:30px;color:var(--mut);text-align:center}
+#src{display:block;text-align:center;padding:16px;color:var(--mut);font-size:13px}
+#chk{font-size:12px;color:var(--mut)}#chk.ok{color:#2e9e5b}#chk.bad{color:#d9822b}
+aside{display:none}
+.tl{position:relative;margin-left:8px;border-left:2px solid var(--ln)}
+.ti{position:relative;padding:8px 8px 8px 18px;cursor:pointer;font-size:14px;border-radius:0 8px 8px 0}
+.ti::before{content:'';position:absolute;left:-8px;top:13px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--ln)}
+.ti.done::before{background:var(--mut);border-color:var(--mut)}
+.ti.on{background:rgba(31,143,214,.12);color:var(--hl);font-weight:600}.ti.on::before{background:var(--hl);border-color:var(--hl)}
+.ti small{display:block;color:var(--mut);font-weight:400;font-size:12px}
+aside h4{margin:0 0 12px;font-size:13px;color:var(--mut);font-weight:600}
+details.cg{border-bottom:1px solid var(--ln)}
+details.cg summary{cursor:pointer;padding:10px 4px;font-weight:600;font-size:14px;display:flex;justify-content:space-between;list-style:none}
+details.cg summary::-webkit-details-marker{display:none}details.cg summary::after{content:'▾';color:var(--mut)}details.cg[open] summary::after{content:'▴'}
+.ci{display:block;width:100%;text-align:left;border:0;background:none;padding:7px 8px;border-radius:8px;font-size:14px;cursor:pointer;line-height:1.4}
+.ci:hover{background:var(--card)}.ci.on{background:var(--hl);color:#fff}
+@media(min-width:1000px){
+#wrap{display:grid;grid-template-columns:240px minmax(0,1fr) 330px;max-width:1500px;margin:0 auto;align-items:start}
+aside{display:block;position:sticky;top:var(--hh,120px);height:calc(100vh - var(--hh,120px));overflow:auto;padding:14px 12px}
+#tl{border-right:1px solid var(--ln)}#cats{border-left:1px solid var(--ln)}
+.pick{display:none}main{max-width:none;margin:0;width:100%}
+}
+</style><link rel="stylesheet" href="brand.css">
+
+<style>.offl,#dl,#dls{display:none!important}</style></head><body>
+<header>
+<div id="info"></div><div id="chk"></div>
+<div class="bar pick"><input id="q" placeholder="দোয়া খুঁজুন…"><select id="s" title="দোয়া"></select></div>
+<div class="bar">
+<button id="pv" title="আগের">◀</button><button class="play" id="go">▶</button><button id="nx" title="পরের">▶|</button>
+<label class="t"><input type="checkbox" id="wm" checked>শব্দার্থ</label>
+<label class="t"><input type="checkbox" id="tr" checked>উচ্চারণ</label>
+<label class="t"><input type="checkbox" id="au" checked>অটো-পরের</label>
+<label class="t"><input type="checkbox" id="al">সব অনুবাদ</label>
+<select id="sp" style="flex:0 0 auto"><option value="0.75">০.৭৫x</option><option value="1" selected>১x</option><option value="1.25">১.২৫x</option></select>
+<button id="dl" title="সব দোয়ার লেখা, অডিও ও ফন্ট অফলাইনের জন্য ডাউনলোড">⬇ অফলাইন ডাউনলোড</button><span id="dls" style="font-size:13px;color:var(--mut)"></span>
+</div></header>
+<div id="wrap">
+<aside id="tl"><h4>আয়াতের টাইমলাইন</h4><div class="tl" id="tlb"></div></aside>
+<main id="m"><div id="msg">দোয়া বেছে প্লে বাটন চাপুন।</div></main>
+<aside id="cats"><input id="q2" placeholder="দোয়া খুঁজুন…" style="width:100%;margin-bottom:8px"><div id="cl"></div></aside>
+</div>
+<audio id="a" preload="auto"></audio>
+<script>
+const API='https://api.quran.com/api/v4',RECITER=7,TR=161;
+const AUD=['https://verses.quran.foundation/','https://verses.quran.com/'],WBW=['https://audio.qurancdn.com/','https://verses.quran.foundation/'];
+// slug | title | verses (same 101 pages as quran.com/bn/duas, same order)
+const D=[
+["মৌলিক দোয়া",`acceptance|আমল কবুলের দোয়া|2:127-128,14:40-41,46:15,27:19
+confidence|আত্মবিশ্বাসের দোয়া|20:25-28,28:21-22,28:24,18:10
+daily-life|দৈনন্দিন জীবনের দোয়া|2:201,2:286,3:8,20:114,25:74,17:24,28:24
+everyday-duas|ছোট দৈনন্দিন দোয়া (মুখস্থের জন্য)|2:201,20:114,17:24,25:74,18:10,23:118,7:23
+arabic-english-transliteration|আরবি, অনুবাদ ও উচ্চারণসহ দোয়া|2:201,2:286,3:8,7:23,20:114,17:24,21:87
+new-muslims|নতুন মুসলিমদের জন্য দোয়া|1:5-7,2:201,3:8,3:16,3:193,20:114,7:23
+powerful-duas|শক্তিশালী দোয়া|2:201,2:286,3:8,7:23,20:25-28,21:83,21:87,17:24
+rabbana|রাব্বানা দোয়াসমূহ|2:127-128,2:201,2:250,2:285-286,3:8-9,3:16,3:191-194,5:83-84,7:23,7:89,7:126,10:85-86,14:37-38,14:40-41,18:10,25:65-66,25:74,40:7-9,59:10,60:4-5,66:8
+topics|বিষয়ভিত্তিক দোয়া|1:5-7,2:201,2:286,3:8,3:193,7:23,17:24,20:114,21:87,23:118,25:74,59:10`],
+["নবীদের দোয়া",`adam-hawwa|আদম ও হাওয়া (আ.)-এর দোয়া|7:23,2:37
+prophet-al-yasa|নবী আল-ইয়াসা (আ.)|6:86,38:48
+prophet-ayyub-illness|আইয়ুব (আ.)-এর অসুস্থতা ও দোয়া|21:83-84,38:41-44
+prophet-dhul-kifl|নবী যুল-কিফল (আ.)|21:85-86,38:48
+prophet-idris|নবী ইদরিস (আ.)|19:56-57,21:85-86
+prophet-ilyas|নবী ইলিয়াস (আ.)|37:123-132,6:85
+prophet-ishaq|নবী ইসহাক (আ.)|11:71-73,37:112-113
+prophet-salih|নবী সালিহ (আ.)|7:73-79,11:61-64
+prophet-yahya|নবী ইয়াহইয়া (আ.)|3:38-41,19:7-15
+prophet-ayyub|আইয়ুব (আ.)-এর দোয়া|21:83,38:41
+prophet-dawud|দাউদ ও সুলাইমান (আ.)-এর কৃতজ্ঞতা|27:15-16
+prophet-harun|হারুনের জন্য মূসা (আ.)-এর দোয়া|20:29-32,28:34
+prophet-hud|হুদ (আ.)-এর আল্লাহর ওপর ভরসা|11:53-56
+prophet-ibrahim|ইবরাহীম (আ.)-এর দোয়া|2:126-129,14:35-41,26:83-89,37:100,60:4-5
+prophet-isa|ঈসা (আ.) সম্পর্কিত দোয়া|5:114-118,3:52-53
+prophet-ismail|কাবায় ইবরাহীম ও ইসমাঈল (আ.)|2:127-129
+prophet-lut|লূত (আ.)-এর দোয়া|26:169,29:30
+prophet-muhammad|নবী মুহাম্মাদ ﷺ-এর দোয়া|17:80,20:114,21:112,23:93-94,23:97-98,23:118
+prophet-musa|মূসা (আ.)-এর দোয়া|7:151,7:155-156,20:25-28,28:16,28:21,28:24,44:20-21
+prophet-nuh|নূহ (আ.)-এর দোয়া|11:41,11:45-47,23:26-29,26:117-118,54:10
+prophet-nuh-forgiveness|ক্ষমার জন্য নূহ (আ.)-এর দোয়া|11:47,71:28
+prophets|নবীগণের দোয়া|7:23,21:87,21:83,21:89,11:47,14:40,20:25-28,27:19,28:16
+prophet-shuayb|শুআইব (আ.)-এর দোয়া ও ভরসা|7:89,11:88
+prophet-sulayman|সুলাইমান (আ.)-এর দোয়া ও কৃতজ্ঞতা|27:19,38:35,27:40
+prophet-yaqub|ইয়াকুব (আ.)-এর ধৈর্য|12:18,12:83,12:86-87
+prophet-yunus|ইউনুস (আ.)-এর দোয়া|21:87-88
+prophet-yusuf|ইউসুফ (আ.)-এর দোয়া|12:101
+prophet-zakariya|যাকারিয়া (আ.)-এর দোয়া|3:38,19:4-6,21:89`],
+["ইবাদত ও চিন্তা",`fasting|রমজান ও রোজা|2:183-186
+laylatul-qadr|লাইলাতুল কদর|97:1-5,44:3-6
+remembrance-reflection|যিকির ও চিন্তা-ভাবনা|3:190-191,13:28,33:41-42
+rabbi-jalni-muqim-as-salah|নামাজের জন্য ইবরাহীম (আ.)-এর দোয়া|14:40-41
+day-night|দিন-রাত নিয়ে চিন্তা|3:190,10:6,25:61-62`],
+["পরিবার ও সমাজ",`believers|মুমিনদের জন্য দোয়া|59:10,14:41,71:28,40:7-9
+children|সন্তানদের জন্য দোয়া|14:40,3:38,19:4-6,21:89,37:100,46:15,25:74
+family|পরিবার, বিয়ে ও স্বামী-স্ত্রী|25:74,46:15,14:40,37:100
+friends-loved-ones|বন্ধু ও প্রিয়জন|59:10,14:41,71:28
+parents|পিতামাতা ও মৃত পিতামাতার জন্য|17:23-24,14:41,71:28,46:15,27:19
+peace|শান্তির দোয়া|2:201,59:10,25:74
+pious-spouse|নেককার জীবনসঙ্গী|25:74,14:40
+righteous-believers|নেককার মুমিনগণ|3:191-194,23:109,23:118,25:65-66,25:74,59:10
+righteous-offspring|নেক সন্তান ও গর্ভাবস্থা|3:38,7:189,19:5-6,37:100,46:15,21:89
+ummah|উম্মাহর জন্য দোয়া|59:10,2:286,3:147,10:85-86
+unity|ঐক্যের দোয়া|59:10,3:103,49:10`],
+["ক্ষমা ও রহমত",`forgiveness|ক্ষমার দোয়া|7:23,2:286,23:118,3:16,3:147,71:28
+forgiveness-of-sins|গুনাহ মাফের দোয়া|3:16,3:193,3:135-136,2:286,40:7
+mercy|আল্লাহর রহমত|7:23,23:118,40:7,18:10,17:24
+repentance|তাওবা|66:8,25:70-71,39:53,3:135-136,7:23`],
+["হিদায়াত ও জ্ঞান",`benefit-from-quran|কুরআন শেখা ও উপকৃত হওয়া|20:114,20:25-28,17:82,54:17
+character|সুন্দর চরিত্র|59:10,46:15,3:193,25:74,31:18-19
+exam-success|পরীক্ষায় সফলতা|20:25-28,20:114,18:10,28:24
+guidance|হিদায়াত ও সিরাতুল মুস্তাকিম|1:5-7,3:8,18:10,28:22
+heart|অন্তর|3:8,26:88-89,59:10
+humility|বিনয়|7:23,28:16,28:24,21:87
+knowledge|জ্ঞান|20:114,2:32,20:25-28
+righteousness|নেক আমল|46:15,27:19,26:83-85,3:193,25:74
+sincerity|ইখলাস|98:5,6:162-163,39:2,2:127
+studying|পড়াশোনা|20:25-28,20:114,2:32
+wisdom|প্রজ্ঞা|2:269,26:83,31:12,27:19`],
+["সুরক্ষা ও বিপদ",`anxiety|দুশ্চিন্তা, বিষণ্নতা ও উদ্বেগ|94:5-6,13:28,20:25-28,12:86,3:173,114:1-6
+black-magic-protection|রুকইয়াহ (জাদু থেকে সুরক্ষা)|113:1-5,114:1-6,23:97-98,7:200-201,41:36
+enemies|শত্রু ও ক্ষতিকারকদের থেকে|2:250,3:147,7:89,26:118,54:10,28:21,44:20-21
+evil-eye|বদনজর থেকে সুরক্ষা|113:1-5,114:1-6,12:67
+fear|ভয়|3:173,28:21,20:45-46,9:40
+hardship|কষ্ট, দুঃখ ও শোক|12:86,12:83,21:83,2:155-157,94:5-6
+health|সুস্থতা ও আরোগ্য|26:80,17:82,10:57,21:83
+heart-healing|অন্তরের রোগ|3:8,26:88-89,10:57,59:10
+oppression|জুলুমের বিরুদ্ধে|4:75,10:85-86,28:21,54:10,66:11
+pain-sickness|ব্যথা ও অসুখ (শিফা)|21:83,26:80,17:82,10:57
+palestine|ফিলিস্তিন ও নির্যাতিতদের জন্য|2:250,3:147,4:75,10:85-86,59:10
+patience|ধৈর্য|2:250,7:126,12:18,2:155-157,12:86
+protection|মন্দ ও শয়তান থেকে সুরক্ষা|23:97-98,113:1-5,114:1-6,7:200-201,40:27
+relief|স্বস্তি|94:5-6,21:87,12:86,20:25-28,65:2-3
+safety|নিরাপত্তা|2:126,14:35,23:29,28:21
+steadfastness|অবিচলতা|3:8,2:250,14:27,3:147
+strength|শক্তি|2:250,3:147,3:173,20:25-28
+travel|সফর ও যাত্রার নিরাপত্তা|43:13-14,11:41,23:29,17:80
+victory|বিজয়|2:250,3:147,7:89,54:10,3:126
+waswas|ওয়াসওয়াসা|114:1-6,23:97-98,7:200-201,41:36,3:8`],
+["রিযিক ও কৃতজ্ঞতা",`gratitude|কৃতজ্ঞতা|27:19,46:15,31:12,14:7,2:152
+hajj-umrah|হজ ও উমরাহ|2:126-129,2:200-201,14:35-41
+provision-wealth|রিযিক ও সম্পদ|5:114,28:24,3:26-27,11:6,65:2-3
+rabbi-inni-lima-anzalta|রিযিকের জন্য মূসা (আ.)-এর দোয়া|28:24
+rain|বৃষ্টি ও বরকত|71:10-12,11:52,7:96
+success-barakah|সফলতা ও বরকত|2:201,18:10,28:24,27:19,17:80
+work-career|কাজ ও পেশা|28:24,28:26,11:88,62:10`],
+["আখিরাত",`deceased|মৃতদের জন্য দোয়া|59:10,14:41,71:28,17:24
+good-ending|উত্তম পরিণতি|12:101,3:193,7:126
+hereafter|আখিরাত|2:201,3:191-194,25:65-66,66:8,14:41
+jannah|জান্নাত|66:11,26:83-89,40:8-9,3:193-194
+protection-from-hellfire|জাহান্নাম থেকে রক্ষা|2:201,3:16,3:191,25:65-66,40:7
+when-someone-dies|কেউ মারা গেলে|2:155-157,17:24,59:10,71:28,14:41`]];
+const KNOWN=new Set('acceptance confidence daily-life everyday-duas arabic-english-transliteration new-muslims powerful-duas rabbana topics adam-hawwa prophet-al-yasa prophet-ayyub-illness prophet-dhul-kifl prophet-idris prophet-ilyas prophet-ishaq prophet-salih prophet-yahya prophet-ayyub prophet-dawud prophet-harun prophet-hud prophet-ibrahim prophet-isa prophet-ismail prophet-lut prophet-muhammad prophet-musa prophet-nuh prophet-nuh-forgiveness prophets prophet-shuayb prophet-sulayman prophet-yaqub prophet-yunus prophet-yusuf prophet-zakariya believers children family friends-loved-ones parents peace pious-spouse righteous-believers righteous-offspring ummah unity benefit-from-quran character exam-success guidance heart humility knowledge righteousness sincerity studying wisdom anxiety black-magic-protection enemies evil-eye fear hardship health heart-healing oppression pain-sickness palestine patience protection relief safety steadfastness strength travel victory waswas gratitude hajj-umrah provision-wealth rabbi-inni-lima-anzalta rain success-barakah work-career'.split(' '));
+const L=[];D.forEach(([c,t])=>t.split('\n').forEach(r=>{const[s,n,v]=r.split('|');L.push({c,s,n,v});}));
+const bd=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+const $=i=>document.getElementById(i),a=$('a'),m=$('m'),sel=$('s'),btn=$('go');
+const urlOf=(B,p,n)=>/^https?:/.test(p)?p:p.startsWith('//')?'https:'+p:B[n]+p.replace(/^\/+/,'');
+const keysOf=r=>r.split(',').flatMap(s=>{const[c,v]=s.split(':'),[x,y]=v.split('-').map(Number);return Array.from({length:(y||x)-x+1},(_,i)=>c+':'+(x+i));});
+const say=t=>{$('dls').textContent=t;};
+function clean(h){const t=document.createElement('template');t.innerHTML=String(h).replace(/<sup[\s\S]*?<\/sup>/g,'');return t.content.textContent.trim();}
+const DLD=new Set(),FONT='https://verses.quran.foundation/fonts/quran/hafs/uthmanic_hafs/UthmanicHafs1Ver18.woff2';
+let cur=-1,idx=0,verses=[],W=[],last=-1,on=false,gen=0,token=0,n1=0;const cache=new Map();
+function fill(){ // dropdown (grouped, filtered by search box)
+  const q=$('q').value.trim().toLowerCase();sel.innerHTML='';let g=null,cnt=0;
+  L.forEach((x,i)=>{if(q&&!(x.n+' '+x.c+' '+x.v+' '+x.s).toLowerCase().includes(q))return;
+    if(!g||g.label!==x.c){g=document.createElement('optgroup');g.label=x.c;sel.append(g);}
+    g.append(new Option(bd(i+1)+'. '+x.n,i));cnt++;});
+  if(!cnt)sel.add(new Option('কিছু পাওয়া যায়নি',-1));else if(L[idx]&&[...sel.options].some(o=>+o.value===idx))sel.value=idx;
+}
+// ---- same loading system as the reference (IndexedDB 'qbn4', Quran.com API, saved copy used first) ----
+const DB=new Promise((res,rej)=>{const r=indexedDB.open('qbn4',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);});
+const kvGet=k=>DB.then(db=>new Promise(res=>{const q=db.transaction('kv').objectStore('kv').get(k);q.onsuccess=()=>res(q.result);q.onerror=()=>res(undefined);})).catch(()=>undefined);
+const kvSet=(k,v)=>DB.then(db=>new Promise(res=>{const t=db.transaction('kv','readwrite');t.objectStore('kv').put(v,k);t.oncomplete=()=>res(true);t.onerror=()=>res(false);t.onabort=()=>res(false);})).catch(()=>false);
+async function jget(u){const r=await fetch(u);if(!r.ok)throw new Error(r.status);return r.json();}
+const withTimeout=(p,ms)=>Promise.race([p,new Promise((_,rej)=>setTimeout(()=>rej(new Error('timeout')),ms))]);
+let objUrl=null;const chp=new Map();
+function parse(v){
+  const au=v.audio||{};
+  let seg=(au.segments||[]).map(x=>x.length>=4?[x[0],x[2],x[3]]:[x[0],x[1],x[2]]);
+  if(seg.length&&Math.min(...seg.map(x=>x[0]))===0)seg=seg.map(x=>[x[0]+1,x[1],x[2]]);
+  const e=v.words.find(w=>w.char_type_name==='end')||{};
+  return{key:v.verse_key,au:au.url||'',seg,bn:clean(v.translations?.[0]?.text||''),
+    end:e.text_qpc_hafs||e.text_uthmani||'',
+    words:v.words.filter(w=>w.char_type_name==='word').map(w=>({t:w.text_qpc_hafs||w.text_uthmani||w.text,m:w.translation?.text||'',tl:w.transliteration?.text||'',au:w.audio_url||''}))};
+}
+async function fetchPage(c,p){ // page 1 = exactly the reference's request
+  const j=await jget(`${API}/verses/by_chapter/${c}?language=bn&words=true&word_fields=text_uthmani,text_qpc_hafs&translations=${TR}&audio=${RECITER}&per_page=50`+(p>1?`&page=${p}`:''));
+  return j.verses.map(parse);
+}
+function getPage(c,p){
+  const key=c+':'+p;
+  if(!chp.has(key))chp.set(key,(async()=>{
+    const ck=p===1?'ch:'+c:'ch:'+c+':p'+p,hit=await kvGet(ck);
+    if(hit&&hit.verses&&hit.verses.length){hit.verses.forEach(o=>cache.set(o.key,o));return;}
+    let err;
+    for(let t=0;t<2;t++){try{const ls=await withTimeout(fetchPage(c,p),30000);ls.forEach(o=>cache.set(o.key,o));kvSet(ck,{verses:ls,timed:ls.some(v=>v.seg.length)});return;}catch(e){err=e;}}
+    chp.delete(key);throw err;
+  })());
+  return chp.get(key);
+}
+async function getV(k){
+  if(cache.has(k))return cache.get(k);
+  const[c,n]=k.split(':').map(Number);
+  await getPage(c,Math.ceil(n/50));
+  if(!cache.has(k))throw new Error('আয়াত '+k+' পাওয়া যায়নি');
+  return cache.get(k);
+}
+// check one verse: every word, word meaning, translation, audio, word timing
+function chk(v){const miss=[];
+  if(!v.words.length||v.words.some(w=>!w.t))miss.push('শব্দ');
+  if(v.words.some(w=>!w.m))miss.push('শব্দার্থ');if(v.words.some(w=>!w.tl))miss.push('উচ্চারণ');
+  if(!v.bn)miss.push('অনুবাদ');if(!v.au)miss.push('অডিও');if(!v.seg.length)miss.push('শব্দ-সময়');
+  return{ok:!miss.length,miss};}
+function buildTL(){const box=$('tlb');box.innerHTML='';
+  verses.forEach((v,i)=>{const c=chk(v),d=document.createElement('div');d.className='ti';d.innerHTML='<span></span><small></small>';
+    d.firstChild.textContent='আয়াত '+bd(v.key);d.lastChild.textContent=bd(v.words.length)+' শব্দ · '+(c.ok?'✓':'⚠ '+c.miss.join(', '));
+    d.onclick=()=>play(i);box.append(d);});}
+function tlMark(){document.querySelectorAll('#tlb .ti').forEach((d,i)=>{d.classList.toggle('on',i===cur);d.classList.toggle('done',i<cur);});
+  const o=document.querySelector('#tlb .ti.on');o&&o.scrollIntoView({block:'nearest'});}
+function buildCats(){
+  const q=$('q').value.trim().toLowerCase(),box=$('cl');box.innerHTML='';let g=null,det=null;
+  L.forEach((x,i)=>{
+    if(q&&!(x.n+' '+x.c+' '+x.v+' '+x.s).toLowerCase().includes(q))return;
+    if(g!==x.c){g=x.c;det=document.createElement('details');det.className='cg';det.dataset.c=x.c;
+      const s=document.createElement('summary');s.textContent=x.c;det.append(s);if(q||x.c===L[idx].c)det.open=true;box.append(det);}
+    const b=document.createElement('button');b.className='ci'+(i===idx?' on':'');b.dataset.i=i;
+    b.textContent=bd(i+1)+'. '+x.n+(DLD.has(x.s)?' ✓':'');b.onclick=()=>go(i);det.append(b);});
+}
+function syncCats(){ // playing category opens by itself
+  const q=$('q').value.trim();
+  if(!q)document.querySelectorAll('#cl details').forEach(d=>{d.open=d.dataset.c===L[idx].c;});
+  document.querySelectorAll('#cl .ci').forEach(b=>b.classList.toggle('on',+b.dataset.i===idx));
+  const o=document.querySelector('#cl .ci.on');o&&o.scrollIntoView({block:'nearest'});}
+async function load(i){
+  const g=++gen;idx=i;cur=-1;W=[];last=-1;verses=[];a.pause();
+  const x=L[i];sel.value=i;$('tlb').innerHTML='';$('chk').textContent='';syncCats();
+  $('info').innerHTML=`${bd(i+1)}/${bd(L.length)} · ${x.n}<small>${x.c}</small>`;
+  m.innerHTML='<div id="msg">লোড হচ্ছে…</div>';
+  const ks=keysOf(x.v),res=await Promise.allSettled(ks.map(getV));
+  if(g!==gen)return false;
+  verses=res.filter(r=>r.status==='fulfilled').map(r=>r.value);
+  if(!verses.length){
+    const why=String((res[0].reason&&res[0].reason.message)||'');
+    m.innerHTML='<div id="msg">লোড করা যায়নি। ইন্টারনেট সংযোগ দিয়ে আবার চেষ্টা করুন।<br><br><button id="rt">আবার চেষ্টা করুন</button></div>';
+    $('rt').onclick=()=>load(i);return false;
+  }
+  render(x);buildTL();tlMark();
+  const bad=verses.filter(v=>!chk(v).ok).length,miss=res.length-verses.length,c=$('chk');
+  c.className=(bad||miss)?'bad':'ok';
+  c.textContent=(bad||miss)?'⚠ '+bd(verses.length)+'/'+bd(res.length)+'টি আয়াত লোড'+(bad?' · '+bd(bad)+'টিতে কিছু অংশ নেই (টাইমলাইনে দেখুন)':''):'✓ '+bd(verses.length)+'টি আয়াত — সব শব্দ, শব্দার্থ, অনুবাদ ও অডিও আছে';
+  return true;
+}
+function render(x){
+  m.innerHTML='';
+  verses.forEach((v,i)=>{
+    const d=document.createElement('div');d.className='v';d.id='v'+i;if($('al').checked)d.classList.add('show');
+    d.innerHTML='<div class="k"><span></span><button title="এই আয়াত থেকে শুরু">▶</button></div><div class="ar"></div><div class="bn"></div>';
+    d.querySelector('.k span').textContent=bd(v.key);
+    const ar=d.querySelector('.ar');
+    v.words.forEach(w=>{const s=document.createElement('span');s.className='w';const b=document.createElement('b'),n=document.createElement('i'),e2=document.createElement('em');b.textContent=w.t;e2.textContent=w.tl||'';n.textContent=w.m;s.append(b,e2,n);ar.append(s);});
+    const e=document.createElement('span');e.className='end';e.textContent=v.end;ar.append(e);
+    d.querySelector('.bn').textContent=v.bn;d.querySelector('button').onclick=()=>play(i);m.appendChild(d);
+  });
+  const l=document.createElement('a');l.id='src';l.href='https://quran.com/bn/duas'+(KNOWN.has(x.s)?'/'+x.s:'');l.target='_blank';l.rel='noopener';l.textContent=KNOWN.has(x.s)?'Quran.com-এ এই পেজ দেখুন ↗':'Quran.com-এর দোয়া-তালিকা দেখুন ↗';m.appendChild(l);
+}
+// ---- word timings → highlight ----
+function buildT(v,dur){
+  const n=v.words.length,T=new Array(n).fill(null);
+  v.seg.forEach(s=>{if(s[0]>=1&&s[0]<=n&&T[s[0]-1]==null)T[s[0]-1]=s[1];});
+  if(!T.some(x=>x!=null)||!(dur>0&&T.every(x=>x==null||x<=dur+300)))return v.words.map((_,k)=>dur>0?dur*0.02+dur*0.94*k/n:k*600);
+  let p=-1;for(let k=0;k<n;k++)if(T[k]!=null){const t0=p<0?0:T[p];for(let j=p+1;j<k;j++)T[j]=t0+(T[k]-t0)*(j-p)/(k-p);p=k;}
+  for(let j=p+1;j<n;j++)T[j]=T[p]+(Math.max(dur,T[p]+300)-T[p])*(j-p)/(n-p);
+  for(let k=1;k<n;k++)if(T[k]<T[k-1])T[k]=T[k-1];return T;
+}
+(function tick(){
+  const v=verses[cur];
+  if(v&&v.T&&!a.paused){const ms=a.currentTime*1000;let k=-1;for(let j=0;j<v.T.length;j++){if(v.T[j]<=ms)k=j;else break;}
+    if(k!==last){last=k;W.forEach((w,j)=>{w.classList.toggle('h',j===k);w.classList.toggle('seen',j<=k);});}}
+  requestAnimationFrame(tick);
+})();
+a.addEventListener('loadedmetadata',()=>{const v=verses[cur];if(v&&isFinite(a.duration)){v.T=buildT(v,a.duration*1000);last=-1;}});
+const ui=()=>{btn.textContent=on?'⏸':'▶';};
+const safe=()=>{try{const p=a.play();p&&p.catch(e=>{if(e.name==='NotAllowedError'){on=false;ui();say('আবার প্লে বাটন চাপুন');}});}catch(e){}};
+let alt=0;
+a.addEventListener('error',()=>{const v=verses[cur];if(!v||!a.getAttribute('src'))return;
+  if(!alt&&!/^https?:/.test(v.au)){alt=1;a.src=urlOf(AUD,v.au,1);if(on)safe();return;}
+  on=false;ui();say('অডিও লোড হয়নি — ইন্টারনেট দেখুন');});
+function play(i){
+  const t=++token;on=true;ui();say('');alt=0;
+  if(cur>=0){const o=$('v'+cur);o&&o.classList.remove('on');W.forEach(w=>w.classList.remove('h'));}
+  cur=i;last=-1;const v=verses[i],d=$('v'+i);d.classList.add('on');tlMark();
+  W=[...d.querySelectorAll('.w')];W.forEach(w=>w.classList.remove('h','seen','ms'));
+  if(!$('al').checked)d.classList.remove('show');
+  v.T=buildT(v,0);d.scrollIntoView({behavior:'smooth',block:'start'});
+  kvGet('a:'+v.au).then(bl=>{if(t!==token)return;
+    if(objUrl){URL.revokeObjectURL(objUrl);objUrl=null;}
+    if(bl&&bl.size>0){objUrl=URL.createObjectURL(bl);a.src=objUrl;}else a.src=urlOf(AUD,v.au,0);
+    a.playbackRate=+$('sp').value;safe();});
+  a.onended=()=>{if(t!==token)return;
+    W.forEach(w=>{w.classList.remove('h');w.classList.add('seen');});d.classList.add('show');
+    if(i+1<verses.length)play(i+1);
+    else if($('au').checked&&idx+1<L.length)load(idx+1).then(ok=>{if(ok&&on)play(0);});
+    else{on=false;ui();}};
+}
+btn.onclick=()=>{
+  if(on){on=false;a.pause();ui();return;}
+  if(!verses.length){on=true;ui();load(idx).then(ok=>{if(ok&&on)play(0);else{on=false;ui();}});return;}
+  if(cur>=0&&a.getAttribute('src')&&!a.ended){on=true;ui();safe();}else play(cur>=0&&cur<verses.length-1?cur:0);
+};
+const go=i=>{token++;on=false;a.pause();ui();load(i);};
+sel.onchange=()=>{if(+sel.value>=0)go(+sel.value);};
+$('pv').onclick=()=>go((idx+L.length-1)%L.length);
+$('nx').onclick=()=>go((idx+1)%L.length);
+$('q').oninput=()=>{$('q2').value=$('q').value;fill();buildCats();};
+$('q2').oninput=()=>{$('q').value=$('q2').value;fill();buildCats();};
+$('al').onchange=()=>document.querySelectorAll('.v[id]').forEach((d,i)=>d.classList.toggle('show',$('al').checked||i<cur));
+$('tr').onchange=()=>document.body.classList.toggle('nt',!$('tr').checked);
+$('wm').onchange=()=>document.body.classList.toggle('nm',!$('wm').checked);
+$('sp').onchange=()=>{a.defaultPlaybackRate=a.playbackRate=+$('sp').value;};
+// tap a word: show its meaning and hear it
+const wa=new Audio();let pw=null;
+m.addEventListener('click',e=>{
+  const el=e.target.closest('.w');if(!el)return;
+  const vEl=el.closest('.v'),i=+vEl.id.slice(1),k=[...vEl.querySelectorAll('.w')].indexOf(el),w=verses[i]&&verses[i].words[k];
+  el.classList.add('ms');if(!w||!w.au)return;
+  on=false;a.pause();ui();wa.pause();pw&&pw.classList.remove('pw');pw=el;el.classList.add('pw');
+  wa.onended=()=>el.classList.remove('pw');
+  wa.onerror=()=>{if(!/^https?:/.test(w.au)&&!wa._b){wa._b=1;wa.src=urlOf(WBW,w.au,1);wa.play().catch(()=>{});}else el.classList.remove('pw');};
+  wa._b=0;kvGet('a:'+w.au).then(bl=>{wa.src=(bl&&bl.size>0)?URL.createObjectURL(bl):urlOf(WBW,w.au,0);wa.play().catch(()=>el.classList.remove('pw'));});
+});
+async function fetchBlob(u){const r=await fetch(u);if(!r.ok)throw new Error(r.status);return r.blob();}
+async function dlFile(p,B){
+  const ex=await kvGet('a:'+p);if(ex&&ex.size>0)return;let e;
+  for(let n=0;n<2;n++){try{await kvSet('a:'+p,await withTimeout(fetchBlob(urlOf(B,p,n)),60000));return;}catch(x){e=x;}}
+  throw e;}
+let busy=false;
+async function download(){
+  if(busy)return;busy=true;$('dl').disabled=true;
+  const keys=[...new Set(L.flatMap(x=>keysOf(x.v)))],bad=new Set();let n=0;
+  try{if(!(await kvGet('font')))await kvSet('font',await fetchBlob(FONT));}catch(e){}
+  const run=async(items,fn,label,par)=>{const q=[...items],tot=q.length;let d=0;
+    const w=async()=>{while(q.length){const it=q.shift();try{await fn(it);}catch(e){bad.add(it.id||it);}d++;say(label+' '+bd(d)+'/'+bd(tot)+(bad.size?' (ব্যর্থ '+bd(bad.size)+')':''));}};
+    await Promise.all(Array.from({length:par},w));};
+  await run(keys,k=>getV(k),'আয়াত',3);
+  const tasks=new Map();
+  keys.forEach(k=>{const v=cache.get(k);if(!v)return;
+    if(v.au)tasks.set('A|'+v.au,{id:'A|'+v.au,p:v.au,B:AUD});
+    v.words.forEach(w=>{if(w.au)tasks.set('W|'+w.au,{id:'W|'+w.au,p:w.au,B:WBW});});});
+  await run(tasks.values(),x=>dlFile(x.p,x.B),'অডিও',6);
+  L.forEach(x=>{const ks=keysOf(x.v);
+    const full=ks.every(k=>{const v=cache.get(k);return v&&!(v.au&&bad.has('A|'+v.au))&&v.words.every(w=>!(w.au&&bad.has('W|'+w.au)));});
+    if(full){DLD.add(x.s);kvSet('dl:'+x.s,1);}});
+  buildCats();syncCats();busy=false;$('dl').disabled=false;
+  say(bad.size?'⚠ '+bd(bad.size)+'টি ফাইল ডাউনলোড হয়নি — ইন্টারনেট দেখে আবার চাপুন':'✓ সব ১০১টি দোয়া অফলাইনের জন্য ডাউনলোড হয়েছে');}
+$('dl').onclick=()=>{if(confirm('সব ১০১টি দোয়ার লেখা, আয়াত ও শব্দের অডিও এবং ফন্ট ডাউনলোড হবে (কয়েক মেগাবাইট)। চালিয়ে যাবেন?'))download();};
+kvGet('font').then(b=>b&&b.arrayBuffer().then(buf=>new FontFace('UthmanicHafs',buf).load()).then(f=>document.fonts.add(f))).catch(()=>{});
+Promise.all(L.map(x=>kvGet('dl:'+x.s).then(v=>{if(v)DLD.add(x.s);}))).then(()=>{buildCats();syncCats();});
+const hdr=document.querySelector('header'),hh=()=>document.documentElement.style.setProperty('--hh',hdr.offsetHeight+'px');
+hh();addEventListener('resize',hh);if(window.ResizeObserver)new ResizeObserver(hh).observe(hdr);
+fill();buildCats();load(0);
+</script></body></html>
